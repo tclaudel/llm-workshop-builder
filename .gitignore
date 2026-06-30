@@ -1,0 +1,5 @@
+# bmad generated
+_bmad/
+skills/bmad-*/
+.agents/skills/bmad-*/
+.claude/skills/bmad-*/
